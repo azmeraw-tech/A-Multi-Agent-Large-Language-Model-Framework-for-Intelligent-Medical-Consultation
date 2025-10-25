@@ -1,0 +1,26 @@
+[
+    {
+        "id": "doc1",
+        "name": "Dr. Alice Smith",
+        "specialty": "Cardiology",
+        "experience": "15 years",
+        "location": "New York",
+        "bio": "Expert in heart diseases and preventive care."
+    },
+    {
+        "id": "doc2",
+        "name": "Dr. Bob Johnson",
+        "specialty": "Pediatrics",
+        "experience": "10 years",
+        "location": "Los Angeles",
+        "bio": "Specializes in child health and vaccinations."
+    },
+    {
+        "id": "doc3",
+        "name": "Dr. Carol Lee",
+        "specialty": "Neurology",
+        "experience": "20 years",
+        "location": "Chicago",
+        "bio": "Focuses on brain disorders and migraines."
+    }
+]

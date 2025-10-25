@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google-generativeai
+chromadb
+sentence-transformers
+numpy==1.26.4

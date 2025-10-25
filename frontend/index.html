@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Medical AI Demo</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <h1>Educational Multi-Agent LLM Framework Demo</h1>
+    <p><strong>Warning:</strong> For learning only. Not for real medical use.</p>
+
+    <section>
+        <h2>Consultation Agent</h2>
+        <input type="text" id="consultQuery" placeholder="Enter health query (e.g., 'What are flu symptoms?')">
+        <button onclick="getConsultation()">Submit</button>
+        <div id="consultResponse"></div>
+    </section>
+
+    <section>
+        <h2>Doctor Recommendation Agent</h2>
+        <input type="text" id="symptoms" placeholder="Enter symptoms (e.g., 'chest pain')">
+        <input type="text" id="location" placeholder="Preferred location (optional, e.g., 'New York')">
+        <button onclick="getRecommendation()">Recommend Doctors</button>
+        <div id="recommendResponse"></div>
+    </section>
+
+    <script src="static/js/main.js"></script>
+</body>
+</html>
